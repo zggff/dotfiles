@@ -1,0 +1,19 @@
+theme = dark:Catppuccin Mocha,light:Catppuccin Latte
+
+font-size = 20
+
+font-family = "maple mono"
+font-style = "semibold"
+
+font-family = "Noto Emoji"
+font-family = "Noto Color Emoji"
+font-family = "FontAwesome"
+
+keybind = super+left=previous_tab
+keybind = super+right=next_tab
+
+command = /opt/homebrew/bin/fish --login --interactive
+# command = /opt/homebrew/bin/nu --login --interactive
+
+unfocused-split-opacity = 1
+

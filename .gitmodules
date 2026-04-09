@@ -1,0 +1,6 @@
+[submodule ".config/nvim"]
+	path = .config/nvim
+	url = git@github.com:zggff/nvim_config.git
+[submodule "stow/.config/nvim"]
+	path = stow/.config/nvim
+	url = git@github.com:zggff/nvim_config.git
