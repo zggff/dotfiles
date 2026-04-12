@@ -18,7 +18,8 @@ fish_add_path ~/dev/opt/bin/
 fish_add_path /Applications/calibre.app/Contents/MacOS/
 fish_add_path /Applications/Docker.app/Contents/Resources/bin
 fish_add_path /usr/local/texlive/2025basic/bin/universal-darwin
-fish_add_path "$BUN_INSTALL/bin:$PATH"
+fish_add_path $BUN_INSTALL/bin:$PATH
+fish_add_path ~/.cargo/bin
 
 
 alias ls eza
