@@ -17,3 +17,5 @@ command = /opt/homebrew/bin/fish --login --interactive
 
 unfocused-split-opacity = 1
 
+window-padding-x = 10
+
