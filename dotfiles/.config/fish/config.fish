@@ -6,7 +6,7 @@ set -gx VISUAL $EDITOR
 set BUN_INSTALL "$HOME/.bun"
 set VCPKG_ROOT ~/.vcpkg
 set VULKAN_SDK ~/VulkanSDK/1.4.321.0/macOS
-set JAVA_HOME $(/usr/libexec/java_home -v 21)
+set -x JAVA_HOME (/usr/libexec/java_home -v 21)
 
 set CONFIG ~/dev/dotfiles/dotfiles
 
@@ -23,19 +23,15 @@ fish_add_path /Applications/Docker.app/Contents/Resources/bin
 fish_add_path /usr/local/texlive/2025basic/bin/universal-darwin
 fish_add_path $BUN_INSTALL/bin:$PATH
 fish_add_path ~/.cargo/bin
+fish_add_path /opt/homebrew/opt/libpq/bin
+fish_add_path /opt/homebrew/opt/llvm/bin
+fish_add_path /opt/homebrew/opt/bison/bin
 
 
 alias ls eza
 alias clangl /opt/homebrew/opt/llvm/bin/clang
 alias lldb-dap /opt/homebrew/opt/llvm/bin/lldb-dap
 
-function y
-	set tmp (mktemp -t "yazi-cwd.XXXXXX")
-	command yazi $argv --cwd-file="$tmp"
-	if read -z cwd < "$tmp"; and [ "$cwd" != "$PWD" ]; and test -d "$cwd"
-		builtin cd -- "$cwd"
-	end
-	rm -f -- "$tmp"
-end
 
 starship init fish | source
+auto_activate_venv
